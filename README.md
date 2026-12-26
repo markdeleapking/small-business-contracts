@@ -1,12 +1,17 @@
 # Small business contracts
 
-Five one-page contracts in plain English, and the small generator that writes them.
+Ten one-page contract templates in plain English for freelancers and small businesses, and the small generator that writes them. Copy one, change the names and the price, and send it.
 
 | Contract | Read it | Fill it in online |
 |---|---|---|
 | Freelance design | [freelance-design.md](examples/freelance-design.md) | [form](https://cloudverg.com/tools/contract-maker/freelance-design/) |
 | Photography | [photography.md](examples/photography.md) | [form](https://cloudverg.com/tools/contract-maker/photography/) |
 | Cleaning service | [cleaning-service.md](examples/cleaning-service.md) | [form](https://cloudverg.com/tools/contract-maker/cleaning-service/) |
+| Consulting | [consulting.md](examples/consulting.md) | [form](https://cloudverg.com/tools/contract-maker/consulting/) |
+| Virtual assistant | [virtual-assistant.md](examples/virtual-assistant.md) | [form](https://cloudverg.com/tools/contract-maker/virtual-assistant/) |
+| Social media management | [social-media.md](examples/social-media.md) | [form](https://cloudverg.com/tools/contract-maker/social-media/) |
+| DJ and events | [dj-event.md](examples/dj-event.md) | [form](https://cloudverg.com/tools/contract-maker/dj-event/) |
+| Home repair and handyman | [home-repair.md](examples/home-repair.md) | [form](https://cloudverg.com/tools/contract-maker/home-repair/) |
 | Service agreement | [service.md](examples/service.md) | [form](https://cloudverg.com/tools/contract-maker/) |
 | Confidentiality agreement | [confidentiality.md](examples/confidentiality.md) | [form](https://cloudverg.com/tools/contract-maker/) |
 
@@ -28,10 +33,11 @@ It prints Markdown with lines to sign on. A blank you leave open stays visible i
 | `--us`, `--client` | all | open blank |
 | `--work "one;two;three"` | all but confidential | a list for the trade, open blank for service |
 | `--price`, `--pay` (days to pay) | all but confidential | open blank, 14 |
-| `--start`, `--end` | service, design | open blank |
-| `--start` (first visit or day of the photos) | cleaning, photo | open blank |
+| `--start`, `--end` | service, design, consulting, repair | open blank |
+| `--start` (first day, first visit or day of the event) | assistant, social, cleaning, photo, event | open blank |
 | `--rounds` | design | 2 |
-| `--deposit`, `--deliver` (days) | photo | open blank, 21 |
+| `--deposit` | photo, event | open blank |
+| `--deliver` (days) | photo | 21 |
 | `--visits`, `--cancel` (hours) | cleaning | open blank, 24 |
 | `--notice` (days) | all but confidential | 14 |
 | `--purpose`, `--years` | confidential | open blank, 2 |
