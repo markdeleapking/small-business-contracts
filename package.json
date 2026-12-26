@@ -1,0 +1,13 @@
+{
+  "name": "small-business-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Five short contracts for small businesses, as text and as a tiny generator",
+  "type": "module",
+  "main": "contracts.mjs",
+  "bin": { "small-business-contracts": "cli.mjs" },
+  "scripts": { "test": "node --test", "examples": "node make-examples.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Mark DeLeap King (https://markdeleapking.com)"
+}
